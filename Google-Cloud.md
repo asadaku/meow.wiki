@@ -23,10 +23,15 @@ https://cloud.google.com/sql/docs/postgres/quickstart-proxy-test
 Create the instance using:
 ```
 gcloud sql instances create myinstance1 --tier=db-f1-micro --region=us-central1 --database-version=POSTGRES_12
+gcloud sql users set-password postgres --instance=<instance_name> --password=<instance_password>
+```
+This takes a while actually. You can see the instances you've got active by doing:
+```
+gcloud sql instances list
 ```
 
 Kill the instance after you're done using the command
 ```
-gcloud sql instances patch [INSTANCE_NAME] --activation-policy NEVER
+gcloud sql instances delete <instance_name>
 ```
 copied from https://cloud.google.com/sql/docs/postgres/start-stop-restart-instance#gcloud_1
