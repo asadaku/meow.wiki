@@ -34,4 +34,3 @@ Kill the instance after you're done using the command
 ```
 gcloud sql instances delete <instance_name>
 ```
-copied from https://cloud.google.com/sql/docs/postgres/start-stop-restart-instance#gcloud_1
