@@ -21,6 +21,9 @@ In order to test without incurring charges, you can create a db, populate it, an
 https://cloud.google.com/sql/docs/postgres/quickstart-proxy-test
 
 Create the instance using:
+```
+gcloud sql instances create myinstance1 --tier=db-f1-micro --region=us-central1 --database-version=POSTGRES_12
+```
 
 Kill the instance after you're done using the command
 ```
