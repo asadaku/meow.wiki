@@ -1,0 +1,20 @@
+The cloud infrastructure used for this project is Google Cloud. Specifically, Google Cloud Storage and Google Cloud PostgreSQL
+
+***
+
+## Google Cloud SDK Installation
+To install the google cloud sdk on Ubuntu, follow the instructions here:
+https://cloud.google.com/sdk/docs/downloads-apt-get
+
+***
+
+## Google Cloud Storage Setup
+To set up google cloud storage, you need to set up some buckets. My default, the buckets `Meow` will look for are `meow-unverified-bucket` and `meow-verified-bucket`.
+https://cloud.google.com/storage/docs/quickstart-gsutil
+
+***
+## Google Cloud Database Setup
+The basic guide for setting up a postgresql database are https://cloud.google.com/sql/docs/postgres/quickstarts
+
+### Local postgresql db for testing
+In order to test without incurring charges, you can create a db, populate it, and then delete it after you are done.
