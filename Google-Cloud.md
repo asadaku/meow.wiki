@@ -16,5 +16,6 @@ https://cloud.google.com/storage/docs/quickstart-gsutil
 ## Google Cloud Database Setup
 The basic guide for setting up a postgresql database are https://cloud.google.com/sql/docs/postgres/quickstarts
 
-### Local postgresql db for testing
-In order to test without incurring charges, you can create a db, populate it, and then delete it after you are done.
+### Local postgresql db for local testing
+In order to test without incurring charges, you can create a db, populate it, and then delete it after you are done. I opted for  using a cloud sql proxy to interact with the db instance. No idea of the difference but here goes:
+https://cloud.google.com/sql/docs/postgres/quickstart-proxy-test
